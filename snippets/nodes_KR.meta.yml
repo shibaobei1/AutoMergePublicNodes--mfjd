@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: random
-  name: 10|🇰🇷 韩国|@ripaojiedian
+  name: 11|🇰🇷 韩国|@ripaojiedian
   password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
   port: 36779
   server: 177.2.20.245
@@ -8,3 +8,16 @@ proxies:
   sni: www.lamer.com
   type: anytls
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 12|韩国|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
+    short-id: f0b83ca39040cf62
+  server: 89.19.49.175
+  servername: www.ubuntu.com
+  tls: false
+  type: vless
+  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
